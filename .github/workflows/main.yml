@@ -37,7 +37,7 @@ jobs:
       # 5. Verify Build
       - name: Verify Build
         run: |
-          if [ ! -d "./Shas-Jewellery/dist" ]; then
+          if [ ! -d "./frontend/dist" ]; then
             echo "Error: Build folder not found!"
             exit 1
           fi
