@@ -51,7 +51,7 @@ jobs:
         with:
           server: ${{ secrets.FTP_HOST1 }}
           username: ${{ secrets.FTP_USERNAME1 }}
-          password: ${{ secrets.FTP_PASSWORD2 }}
+          password: ${{ secrets.FTP_PASSWORD21 }}
           protocol: ftps
           port: 21
           local-dir: ./frontend/
