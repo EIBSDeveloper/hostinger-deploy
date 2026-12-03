@@ -49,8 +49,8 @@ jobs:
       - name: Deploy to FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
-          server: ${{ secrets.FTP_HOST00 }}
-          username: ${{ secrets.FTP_USERNAME00 }}
+          server: ${{ secrets.FTP_HOST000 }}
+          username: ${{ secrets.FTP_USERNAME12 }}
           password: ${{ secrets.FTP_PASSWORD00 }}
           protocol: ftps
           port: 21
