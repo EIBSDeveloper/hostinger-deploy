@@ -1,5 +1,5 @@
 
-name: React CI/CD - cPanel
+name: React CI/CD - cPanel(main.yml frontend)
 
 on:
   push:
@@ -50,7 +50,7 @@ jobs:
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_HOST000 }}
-          username: ${{ secrets.FTP_USERNAME12 }}
+          username: ${{ secrets.FTP_USERNAME13 }}
           password: ${{ secrets.FTP_PASSWORD00 }}
           protocol: ftps
           port: 21
