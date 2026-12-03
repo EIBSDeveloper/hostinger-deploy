@@ -49,9 +49,9 @@ jobs:
       - name: Deploy to FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
-          server: ${{ secrets.FTP_HOST1 }}
-          username: ${{ secrets.FTP_USERNAME1 }}
-          password: ${{ secrets.FTP_PASSWORD1 }}
+          server: ${{ secrets.FTP_HOST11 }}
+          username: ${{ secrets.FTP_USERNAME11 }}
+          password: ${{ secrets.FTP_PASSWORD11 }}
           protocol: ftps
           port: 21
           local-dir: ./frontend/
@@ -60,7 +60,5 @@ jobs:
             **/node_modules/**
             **/.git/**
             **/.github/**
-            **/.env
-            **/.env.*
             **/.DS_Store
             **/npm-debug.log
